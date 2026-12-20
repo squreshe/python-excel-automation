@@ -1,0 +1,44 @@
+order_no,date,area,item,units,price
+ord-1041,1.2.2026,WEST,Widget A,17,12.5
+ord-1042,2026-02-27,EAST,Widget A,9,12.50
+ord-1043,25.2.2026,WEST,Sensor Kit,9,45.0
+ord-1044,2.2.2026,WEST,Sensor Kit,15,45.0
+ord-1045,2026-02-18,NORTH,Widget A,15,12.50
+ord-1046,2026-02-06, north,Cable Pack,20,7.25
+ord-1047,22.2.2026,NORTH,Cable Pack,4,7.25
+ord-1048,07/02/2026,West,Widget A,4,12.5
+ord-1049,2026-02-25, south,Cable Pack,11,7.25
+ord-1050,15.2.2026,EAST,Cable Pack,17,7.25
+ord-1051,27/02/2026,West ,Widget B,14,19.90
+ord-1051,27/02/2026,West ,Widget B,14,19.90
+ord-1052,2026-02-11, south,Widget B,14,19.90
+ord-1053,2026-02-26,EAST,Widget B,12,19.90
+ord-1054,2026-02-15,SOUTH,Widget A,13,"€ 12.50"
+ord-1055,6.2.2026, south,Cable Pack,17,"€ 7.25"
+ord-1056,2026-02-11,West ,Sensor Kit,1,"€ 45.00"
+ord-1057,2026-02-23,East,Cable Pack,11,7.25
+ord-1058,2026-02-04,East,Widget A,3,"€ 12.50"
+ord-1059,2026-02-25,East ,Sensor Kit,5,"€ 45.00"
+ord-1060,5.2.2026,East,Cable Pack,11,7.25
+ord-1061,26.2.2026,East,Widget B,14,19.90
+ord-1561,26.2.2026,,Widget B,14,19.90
+ord-1062,2026-02-21,South,Sensor Kit,3,45.0
+ord-1063,2026-02-09, west,Cable Pack,1,"€ 7.25"
+ord-1064,2026-02-20,NORTH,Widget A,17,12.5
+ord-1065,2026-02-09,EAST,Widget B,7,"€ 19.90"
+ord-1066,10/02/2026, north,Widget B,9,"€ 19.90"
+ord-1067,2026-02-02,WEST,Widget A,17,12.5
+ord-1068,2026-02-15, west,Cable Pack,16,7.25
+ord-1069,2026-02-23,South ,Widget B,11,19.90
+ord-1070,2026-02-12,East ,Widget B,1,19.90
+ord-1071,2026-02-06,EAST,Widget A,13,12.5
+ord-1671,not a date,North,Widget A,13,12.5
+ord-1072,23/02/2026, south,Widget A,15,12.50
+ord-1073,2026-02-15,EAST,Sensor Kit,12,"€ 45.00"
+ord-1074,02/02/2026, north,Widget B,12,19.90
+ord-1075,2026-02-13,SOUTH,Cable Pack,9,7.25
+ord-1076,2026-02-17,South ,Widget A,9,12.50
+ord-1077,2026-02-19,EAST,Cable Pack,1,"€ 7.25"
+ord-1078,3.2.2026,WEST,Widget B,20,"€ 19.90"
+ord-1079,10.2.2026,WEST,Widget B,2,19.9
+ord-1080,17.2.2026,South,Widget A,19,12.5

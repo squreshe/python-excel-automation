@@ -1,0 +1,44 @@
+Order Number ,Order Date ,Region,Product Name,Quantity,UnitPrice
+ord-1081,2026-03-01,West ,Widget B,12,19.90
+ord-1082,2026-03-18,East,Widget A,18,12.5
+ord-1083,2026-03-15, west,Widget A,17,12.50
+ord-1084,2026-03-26,SOUTH,Sensor Kit,8,45.0
+ord-1085,24.3.2026,East,Cable Pack,16,"€ 7.25"
+ord-1086,20.3.2026, south,Widget B,3,19.9
+ord-1087,9.3.2026,West,Sensor Kit,20,45.0
+ord-1088,16/03/2026, west,Widget A,7,12.5
+ord-1089,23.3.2026,West,Sensor Kit,15,"€ 45.00"
+ord-1090,2026-03-18, north,Sensor Kit,3,"€ 45.00"
+ord-1091,2026-03-15,SOUTH,Cable Pack,9,"€ 7.25"
+ord-1091,2026-03-15,SOUTH,Cable Pack,9,"€ 7.25"
+ord-1092,3.3.2026, east,Widget A,5,12.5
+ord-1093,5.3.2026,EAST,Sensor Kit,4,45.0
+ord-1094,16/03/2026,North ,Cable Pack,1,7.25
+ord-1095,22/03/2026,South ,Cable Pack,10,7.25
+ord-1096,12/03/2026, north,Sensor Kit,4,"€ 45.00"
+ord-1097,25/03/2026, north,Cable Pack,4,7.25
+ord-1098,09/03/2026, north,Widget A,13,"€ 12.50"
+ord-1099,14/03/2026, north,Widget A,9,12.50
+ord-1100,2026-03-21,EAST,Widget B,9,"€ 19.90"
+ord-1101,25/03/2026,WEST,Cable Pack,1,7.25
+ord-1601,25/03/2026,,Cable Pack,1,7.25
+ord-1102,2026-03-24, south,Widget A,14,"€ 12.50"
+ord-1103,2026-03-16, west,Widget B,6,"€ 19.90"
+ord-1104,10/03/2026, south,Sensor Kit,9,"€ 45.00"
+ord-1105,16.3.2026,South,Cable Pack,4,7.25
+ord-1106,7.3.2026,East ,Cable Pack,18,7.25
+ord-1107,2026-03-14, south,Widget B,8,19.90
+ord-1108,2026-03-18,EAST,Sensor Kit,8,"€ 45.00"
+ord-1109,1.3.2026,South ,Cable Pack,13,"€ 7.25"
+ord-1110,09/03/2026,EAST,Widget A,16,"€ 12.50"
+ord-1111,22.3.2026,South ,Widget B,3,"€ 19.90"
+ord-1711,not a date,North,Widget B,3,"€ 19.90"
+ord-1112,13.3.2026,NORTH,Cable Pack,14,"€ 7.25"
+ord-1113,02/03/2026,West ,Cable Pack,19,"€ 7.25"
+ord-1114,2026-03-15,South,Widget A,8,12.50
+ord-1115,27.3.2026,North,Cable Pack,3,7.25
+ord-1116,2026-03-26,EAST,Widget B,19,19.90
+ord-1117,21/03/2026, north,Cable Pack,4,7.25
+ord-1118,17.3.2026,South,Widget B,13,"€ 19.90"
+ord-1119,1.3.2026,EAST,Sensor Kit,15,"€ 45.00"
+ord-1120,16.3.2026, west,Widget B,18,19.90
